@@ -1,0 +1,10 @@
+{% extends 'daily_quote_app/base.html' %}
+{% load static %}
+
+{% block content %}
+<div class="quote-card text-center p-5 mx-auto shadow-lg rounded" style="max-width: 700px; background: linear-gradient(135deg, #f9f9f9, #e0f7fa);">
+    <h2 class="mb-4 fst-italic">"{{ quote }}"</h2>
+    <p class="text-end fw-bold">- {{ author }}</p>
+    <a href="{% url 'home' %}" class="btn btn-primary mt-3">New Quote</a>
+</div>
+{% endblock %}
